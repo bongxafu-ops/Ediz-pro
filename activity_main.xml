@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical"
+ android:background="#09090D" android:padding="10dp" android:layout_width="match_parent" android:layout_height="match_parent">
+<TextView android:text="ToonFX Pro" android:textColor="#FFFFFF" android:textSize="25sp" android:textStyle="bold"
+ android:padding="6dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<TextView android:id="@+id/status" android:text="AI Video Editor • Ready" android:textColor="#BDBDBD"
+ android:padding="6dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<Button android:id="@+id/importBtn" android:text="＋ IMPORT VIDEO" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<VideoView android:id="@+id/videoView" android:background="#000000" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+<TextView android:text="TOOLS" android:textColor="#FFFFFF" android:textStyle="bold" android:padding="5dp"
+ android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+<Button android:id="@+id/cut" android:text="✂ Cut"/>
+<Button android:id="@+id/text" android:text="T Text"/>
+<Button android:id="@+id/audio" android:text="🎵 Audio"/>
+<Button android:id="@+id/speed" android:text="⏩ Speed"/>
+<Button android:id="@+id/effects" android:text="✨ Effects"/>
+</LinearLayout></HorizontalScrollView>
+<TextView android:text="AI FEATURES" android:textColor="#FFFFFF" android:textStyle="bold" android:padding="5dp"
+ android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+<Button android:id="@+id/dub" android:text="🌐 AI Dub"/>
+<Button android:id="@+id/voice" android:text="🎙 Voice"/>
+<Button android:id="@+id/style" android:text="🤖 Style"/>
+<Button android:id="@+id/caption" android:text="CC Captions"/>
+</LinearLayout></HorizontalScrollView>
+<Button android:id="@+id/export" android:text="EXPORT MP4" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>

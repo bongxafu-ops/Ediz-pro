@@ -1,0 +1,3 @@
+The workflow expects a standard Gradle wrapper (`gradlew` and `gradle/wrapper/*`).
+If GitHub reports that gradlew is missing, generate/upload the wrapper from Android Studio
+or a Gradle environment. The source project itself is ready for Android Studio/Gradle.
